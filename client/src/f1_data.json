@@ -6407,7 +6407,7 @@
       "points": 20
     }
   ],
-  "last_updated": "2026-12-19T09:05:49.543Z",
+  "last_updated": "2026-12-20T09:14:04.538Z",
   "races_by_year": {
     "2020": [
       {
@@ -7450,7 +7450,206 @@
         "location": "Lenovo Chinese Grand Prix",
         "date_start": "2024-04-21",
         "date_end": "2024-04-21",
-        "sessions": []
+        "sessions": [],
+        "results": [
+          {
+            "position": 1,
+            "position_text": "1",
+            "driver": "Max Verstappen",
+            "driver_code": "VER",
+            "team": "Red Bull",
+            "points": 25,
+            "time": "1:40:52.554",
+            "status": "Finished"
+          },
+          {
+            "position": 2,
+            "position_text": "2",
+            "driver": "Lando Norris",
+            "driver_code": "NOR",
+            "team": "McLaren",
+            "points": 18,
+            "time": "+13.773",
+            "status": "Finished"
+          },
+          {
+            "position": 3,
+            "position_text": "3",
+            "driver": "Sergio Pérez",
+            "driver_code": "PER",
+            "team": "Red Bull",
+            "points": 15,
+            "time": "+19.160",
+            "status": "Finished"
+          },
+          {
+            "position": 4,
+            "position_text": "4",
+            "driver": "Charles Leclerc",
+            "driver_code": "LEC",
+            "team": "Ferrari",
+            "points": 12,
+            "time": "+23.623",
+            "status": "Finished"
+          },
+          {
+            "position": 5,
+            "position_text": "5",
+            "driver": "Carlos Sainz",
+            "driver_code": "SAI",
+            "team": "Ferrari",
+            "points": 10,
+            "time": "+33.983",
+            "status": "Finished"
+          },
+          {
+            "position": 6,
+            "position_text": "6",
+            "driver": "George Russell",
+            "driver_code": "RUS",
+            "team": "Mercedes",
+            "points": 8,
+            "time": "+38.724",
+            "status": "Finished"
+          },
+          {
+            "position": 7,
+            "position_text": "7",
+            "driver": "Fernando Alonso",
+            "driver_code": "ALO",
+            "team": "Aston Martin",
+            "points": 7,
+            "time": "+43.414",
+            "status": "Finished"
+          },
+          {
+            "position": 8,
+            "position_text": "8",
+            "driver": "Oscar Piastri",
+            "driver_code": "PIA",
+            "team": "McLaren",
+            "points": 4,
+            "time": "+56.198",
+            "status": "Finished"
+          },
+          {
+            "position": 9,
+            "position_text": "9",
+            "driver": "Lewis Hamilton",
+            "driver_code": "HAM",
+            "team": "Mercedes",
+            "points": 2,
+            "time": "+57.986",
+            "status": "Finished"
+          },
+          {
+            "position": 10,
+            "position_text": "10",
+            "driver": "Nico Hülkenberg",
+            "driver_code": "HUL",
+            "team": "Haas F1 Team",
+            "points": 1,
+            "time": "+1:00.476",
+            "status": "Finished"
+          },
+          {
+            "position": 11,
+            "position_text": "11",
+            "driver": "Esteban Ocon",
+            "driver_code": "OCO",
+            "team": "Alpine F1 Team",
+            "points": 0,
+            "time": "+1:02.812",
+            "status": "Finished"
+          },
+          {
+            "position": 12,
+            "position_text": "12",
+            "driver": "Alexander Albon",
+            "driver_code": "ALB",
+            "team": "Williams",
+            "points": 0,
+            "time": "+1:05.506",
+            "status": "Finished"
+          },
+          {
+            "position": 13,
+            "position_text": "13",
+            "driver": "Pierre Gasly",
+            "driver_code": "GAS",
+            "team": "Alpine F1 Team",
+            "points": 0,
+            "time": "+1:09.223",
+            "status": "Finished"
+          },
+          {
+            "position": 14,
+            "position_text": "14",
+            "driver": "Guanyu Zhou",
+            "driver_code": "ZHO",
+            "team": "Sauber",
+            "points": 0,
+            "time": "+1:11.689",
+            "status": "Finished"
+          },
+          {
+            "position": 15,
+            "position_text": "15",
+            "driver": "Lance Stroll",
+            "driver_code": "STR",
+            "team": "Aston Martin",
+            "points": 0,
+            "time": "+1:22.786",
+            "status": "Finished"
+          },
+          {
+            "position": 16,
+            "position_text": "16",
+            "driver": "Kevin Magnussen",
+            "driver_code": "MAG",
+            "team": "Haas F1 Team",
+            "points": 0,
+            "time": "+1:27.533",
+            "status": "Finished"
+          },
+          {
+            "position": 17,
+            "position_text": "17",
+            "driver": "Logan Sargeant",
+            "driver_code": "SAR",
+            "team": "Williams",
+            "points": 0,
+            "time": "+1:35.110",
+            "status": "Finished"
+          },
+          {
+            "position": 18,
+            "position_text": "R",
+            "driver": "Daniel Ricciardo",
+            "driver_code": "RIC",
+            "team": "RB F1 Team",
+            "points": 0,
+            "status": "Retired"
+          },
+          {
+            "position": 19,
+            "position_text": "R",
+            "driver": "Yuki Tsunoda",
+            "driver_code": "TSU",
+            "team": "RB F1 Team",
+            "points": 0,
+            "status": "Retired"
+          },
+          {
+            "position": 20,
+            "position_text": "R",
+            "driver": "Valtteri Bottas",
+            "driver_code": "BOT",
+            "team": "Sauber",
+            "points": 0,
+            "status": "Retired"
+          }
+        ]
       },
       {
         "round": 6,
